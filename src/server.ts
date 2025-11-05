@@ -7,9 +7,9 @@ dotenv.config();
 const PORT = Number(process.env.PORT) || 8080;
 
 (async () => {
-  await connectDatabase(); // Connect DB before starting server
+    await connectDatabase(); // Connect DB before starting server
 
-  app.listen(PORT, () => {
-    console.log(`🚀 Server running at http://localhost:${PORT}`);
-  });
+    app.listen(PORT, () => {
+        console.log(`🚀 Server running at http://localhost:${PORT}`);
+    });
 })();
